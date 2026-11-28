@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BEK ATELIER — Premium Erkaklar Kiyimlari Do'koni</title>
+    <meta
+      name="description"
+      content="BEK ATELIER — O'zbekistondagi premium erkaklar kiyimlari, italyan uslubidagi kostyumlar, ko'ylaklar, poyabzallar va aksessuarlar onlayn do'koni."
+    />
+    <meta property="og:title" content="BEK ATELIER — Premium Erkaklar Kiyimlari Do'koni" />
+    <meta
+      property="og:description"
+      content="Har bir detalda mukammallik. Har bir qadamda ishonch. O'zbekiston bo'ylab tezkor yetkazib berish."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body>
+    <!-- Editorial Preloader -->
+    <div id="preloader" class="preloader" aria-hidden="true">
+      <div class="preloader-inner">
+        <span class="preloader-brand">BEK ATELIER</span>
+        <div class="preloader-line"><span></span></div>
+      </div>
+    </div>
+
+    <!-- Custom Editorial Cursor (Desktop Only) -->
+    <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+    <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+    <!-- Top Sticky Header -->
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <a href="#bosh-sahifa" class="brand-logo" aria-label="BEK ATELIER bosh sahifa">BEK ATELIER</a>
+
+        <nav class="main-nav" aria-label="Asosiy navigatsiya">
+          <a href="#bosh-sahifa" class="nav-link active">Bosh sahifa</a>
+          <a href="#katalog" class="nav-link">Katalog</a>
+          <a href="#yangi-kolleksiya" class="nav-link">Yangi kolleksiya</a>
+          <a href="#chegirmalar" class="nav-link">Chegirmalar</a>
+          <a href="#biz-haqimizda" class="nav-link">Biz haqimizda</a>
+          <a href="#aloqa" class="nav-link">Aloqa</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="search-toggle-btn"
+            class="icon-btn"
+            aria-label="Mahsulot qidirish"
+            aria-expanded="false"
+            aria-controls="header-search-panel"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            id="account-btn"
+            class="icon-btn"
+            aria-label="Shaxsiy kabinet"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            id="wishlist-btn"
+            class="icon-btn icon-btn--badged"
+            aria-label="Tanlangan mahsulotlar"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+            </svg>
+            <span id="wishlist-count" class="action-count" aria-live="polite">0</span>
+          </button>
+
+          <button
+            type="button"
+            id="cart-btn"
+            class="icon-btn icon-btn--badged"
+            aria-label="Xarid savati"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+              <path d="M3 6h18"></path>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span id="cart-count" class="action-count" aria-live="polite">0</span>
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-label="Menyuni ochish"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Header Search Bar -->
+      <div id="header-search-panel" class="header-search-panel" hidden>
+        <div class="container header-search-inner">
+          <form id="header-search-form" class="header-search-form" role="search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="header-search-input"
+              placeholder="Kostyum, zig'ir ko'ylak, Chelsea etik yoki rang bo'yicha qidiring..."
+              autocomplete="off"
+              aria-label="Mahsulot nomi bo'yicha qidirish"
+            />
+            <button type="submit" class="btn btn--sm btn--dark">Qidirish</button>
+            <button type="button" id="search-close-btn" class="search-close-btn" aria-label="Qidiruvni yopish">&times;</button>
+          </form>
+          <div id="header-search-results" class="header-search-results" hidden></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <aside id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true" aria-label="Mobil menyu">
+      <div class="mobile-nav-header">
+        <span class="brand-logo">BEK ATELIER</span>
+        <button type="button" id="mobile-menu-close" class="drawer-close-btn" aria-label="Menyuni yopish">&times;</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="#bosh-sahifa" class="mobile-nav-link">Bosh sahifa</a>
+        <a href="#kategoriyalar" class="mobile-nav-link">Kategoriyalar</a>
+        <a href="#yangi-kolleksiya" class="mobile-nav-link">Yangi kolleksiya</a>
+        <a href="#katalog" class="mobile-nav-link">Katalog</a>
+        <a href="#chegirmalar" class="mobile-nav-link">Chegirmalar</a>
+        <a href="#biz-haqimizda" class="mobile-nav-link">Biz haqimizda</a>
+        <a href="#aloqa" class="mobile-nav-link">Aloqa</a>
+      </nav>
+      <div class="mobile-nav-footer">
+        <p>Toshkent · Amir Temur shoh ko'chasi, 88</p>
+        <p>+998 71 200 45 90</p>
+      </div>
+    </aside>
+
+    <main id="main-content">
+      <!-- 1. Hero Section -->
+      <section id="bosh-sahifa" class="hero-section">
+        <div class="hero-media" data-parallax="0.18">
+          <img
+            src="/src/assets/images/hero_menswear_editorial_1795879968945.jpg"
+            alt="BEK ATELIER kuz-qish kolleksiyasidan kulrang jun pidjak va qumrang kashmir sviter kiygan erkak modeli"
+            class="hero-img"
+            referrerpolicy="no-referrer"
+          />
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-kicker reveal-up">Toshkent Atelier · Kuz–Qish Kolleksiyasi</p>
+            <h1 class="hero-title reveal-up">USLUBINGIZ — SIZNING IMZOINGIZ</h1>
+            <p class="hero-subtitle reveal-up">
+              Har bir detalda mukammallik. Har bir qadamda ishonch.
+            </p>
+            <div class="hero-cta-row reveal-up">
+              <a href="#yangi-kolleksiya" class="btn btn--beige" data-magnetic>
+                Kolleksiyani ko'rish
+              </a>
+              <a href="#katalog" class="btn btn--outline-light" data-magnetic>
+                Xarid qilish
+              </a>
+            </div>
+          </div>
+
+          <!-- 3D Floating Editorial Lookbook Card & Rotating Atelier Crest -->
+          <div class="hero-3d-stage" aria-hidden="false">
+            <div class="atelier-orbit-crest" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="120" height="120">
+                <circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-width="0.75" stroke-dasharray="3 5" />
+                <circle cx="60" cy="60" r="38" fill="none" stroke="currentColor" stroke-width="0.75" />
+                <path d="M60 12 L64 56 L108 60 L64 64 L60 108 L56 64 L12 60 L56 56 Z" fill="none" stroke="currentColor" stroke-width="0.85" />
+              </svg>
+            </div>
+
+            <div class="hero-3d-float-wrap">
+              <article class="hero-floating-card" data-tilt data-hero-float>
+                <div class="hero-floating-img-wrap">
+                  <img
+                    src="/src/assets/images/prod_navy_blazer_studio_1795881198810.jpg"
+                    alt="Savile to'q ko'k italyan blazer kostyumi"
+                    referrerpolicy="no-referrer"
+                  />
+                </div>
+                <div class="hero-floating-info">
+                  <span class="floating-meta">Tanlangan obraz · 3D namoyish</span>
+                  <h2>Savile To'q Ko'k Blazer</h2>
+                  <div class="floating-bottom">
+                    <span class="tabular-nums">3 890 000 so'm</span>
+                    <button type="button" class="text-action-btn" data-open-3d="2">
+                      3D ko'rish &#x21BB;
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Categories Section -->
+      <section id="kategoriyalar" class="section categories-section">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <div>
+              <p class="section-kicker">Bo'limlar</p>
+              <h2 class="section-title">Kolleksiya kategoriyalari</h2>
+            </div>
+            <p class="section-desc">
+              Har bir mavsum va rasmiy uchrashuv uchun moslashtirilgan erkaklar kiyimlari va charm aksessuarlari.
+            </p>
+          </div>
+
+          <div id="categories-grid" class="categories-grid">
+            <!-- Populated by js/main.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. New Collection Horizontal 3D Showcase -->
+      <section id="yangi-kolleksiya" class="section new-collection-section">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <div>
+              <p class="section-kicker">Yangi mavsum</p>
+              <h2 class="section-title">Yangi kolleksiya</h2>
+            </div>
+            <div class="slider-controls">
+              <button type="button" id="slider-prev" class="slider-btn" aria-label="Oldingi mahsulotlar">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg>
+              </button>
+              <button type="button" id="slider-next" class="slider-btn" aria-label="Keyingi mahsulotlar">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="new-collection-track" class="new-collection-track" tabindex="0" aria-label="Yangi kolleksiya mahsulotlari slayd-shou">
+            <!-- Populated by js/main.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Full Filterable Product Catalog -->
+      <section id="katalog" class="section catalog-section">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <div>
+              <p class="section-kicker">Barcha modellar</p>
+              <h2 class="section-title">Mahsulotlar katalogi</h2>
+            </div>
+            <div class="catalog-summary-bar">
+              <span id="catalog-count" class="catalog-count tabular-nums">16 ta mahsulot</span>
+              <button type="button" id="reset-filters-btn" class="reset-link-btn">Filtrlarni tozalash</button>
+            </div>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div id="category-tabs" class="category-tabs" role="tablist" aria-label="Kategoriyalar bo'yicha filtrlash">
+            <!-- Populated by js/filters.js -->
+          </div>
+
+          <!-- Advanced Filter Controls Bar -->
+          <div class="filter-toolbar">
+            <div class="filter-group">
+              <label for="catalog-search-input" class="filter-label">Qidiruv</label>
+              <input
+                type="search"
+                id="catalog-search-input"
+                class="filter-input"
+                placeholder="Nom yoki mato bo'yicha..."
+              />
+            </div>
+
+            <div class="filter-group">
+              <label for="price-filter" class="filter-label">Narx oralig'i</label>
+              <select id="price-filter" class="filter-select">
+                <option value="all">Barcha narxlar</option>
+                <option value="0-1000000">1 000 000 so'mgacha</option>
+                <option value="1000000-2500000">1 000 000 – 2 500 000 so'm</option>
+                <option value="2500000-10000000">2 500 000 so'mdan yuqori</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="size-filter" class="filter-label">O'lcham</label>
+              <select id="size-filter" class="filter-select">
+                <option value="all">Barcha o'lchamlar</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="XXL">XXL</option>
+                <option value="41">41 (Poyabzal)</option>
+                <option value="42">42 (Poyabzal)</option>
+                <option value="43">43 (Poyabzal)</option>
+                <option value="Universal">Universal</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="color-filter" class="filter-label">Rang</label>
+              <select id="color-filter" class="filter-select">
+                <option value="all">Barcha ranglar</option>
+                <option value="Qora">Qora</option>
+                <option value="Oq">Oq</option>
+                <option value="Qumrang">Qumrang</option>
+                <option value="To'q ko'k">To'q ko'k</option>
+                <option value="Kulrang">Kulrang</option>
+                <option value="Jigarrang">Jigarrang</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="sort-select" class="filter-label">Saralash</label>
+              <select id="sort-select" class="filter-select">
+                <option value="popular">Mashhurlik bo'yicha</option>
+                <option value="newest">Yangi kelganlar</option>
+                <option value="price-asc">Narx: arzonidan qimmatiga</option>
+                <option value="price-desc">Narx: qimmatidan arzoniga</option>
+                <option value="discount">Chegirmalar avval</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Product Grid -->
+          <div id="catalog-grid" class="product-grid">
+            <!-- Populated by js/filters.js -->
+          </div>
+
+          <!-- Empty Filter State -->
+          <div id="catalog-empty" class="catalog-empty" hidden>
+            <h3>Tanlangan mezonlar bo'yicha mahsulot topilmadi</h3>
+            <p>Boshqa o'lcham, rang yoki narx oralig'ini tanlab ko'ring.</p>
+            <button type="button" id="empty-reset-btn" class="btn btn--dark">Barcha mahsulotlarni ko'rsatish</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Best Sellers Section -->
+      <section id="eng-kop-sotilgan" class="section bestsellers-section">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <div>
+              <p class="section-kicker">Mijozlar tanlovi</p>
+              <h2 class="section-title">Eng ko'p sotilganlar</h2>
+            </div>
+            <p class="section-desc">
+              Eng yuqori baholangan va xaridorlarimiz tomonidan eng ko'p tanlangan asosiy garderob buyumlari.
+            </p>
+          </div>
+
+          <div id="bestsellers-grid" class="product-grid product-grid--four">
+            <!-- Populated by js/main.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Special Offers Editorial Banner (No fake live ticking countdowns) -->
+      <section id="chegirmalar" class="section offers-section">
+        <div class="container">
+          <div class="offer-editorial-card reveal-up">
+            <div class="offer-content">
+              <p class="section-kicker section-kicker--beige">Mavsumiy maxsus taklif</p>
+              <h2 class="offer-title">Tanlangan kostyum va ustki kiyimlarga 17% gacha chegirma</h2>
+              <p class="offer-desc">
+                BEK ATELIER kuzgi kolleksiyasidagi saralangan italyan jun kostyumlar, suede bomber kurtkalar va charm poyabzallar uchun maxsus narxlar.
+              </p>
+
+              <div class="offer-window-grid" aria-label="Aksiya muddati tafsilotlari">
+                <div class="offer-window-cell">
+                  <span class="offer-num tabular-nums">17%</span>
+                  <span class="offer-unit">Maksimal chegirma</span>
+                </div>
+                <div class="offer-window-cell">
+                  <span class="offer-num tabular-nums">15 Dekabr</span>
+                  <span class="offer-unit">Amal qilish muddati</span>
+                </div>
+                <div class="offer-window-cell">
+                  <span class="offer-num tabular-nums">0 so'm</span>
+                  <span class="offer-unit">1.5 mln dan yetkazib berish</span>
+                </div>
+              </div>
+
+              <div class="offer-actions">
+                <button type="button" id="view-discounts-btn" class="btn btn--beige" data-magnetic>
+                  Chegirmadagi modellarni ko'rish
+                </button>
+              </div>
+            </div>
+
+            <div class="offer-media">
+              <img
+                src="/src/assets/images/fashion_outerwear_jacket_1795879971507.jpg"
+                alt="Qumrang zamsha bomber kurtka va klassik shim"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Why Choose Us & 3D Craftsmanship Flip Showcase -->
+      <section id="biz-haqimizda" class="section why-us-section">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <div>
+              <p class="section-kicker">BEK ATELIER standartlari</p>
+              <h2 class="section-title">Nima uchun biz?</h2>
+            </div>
+            <p class="section-desc">
+              Tikuvchilik an'analari, tabiiy matolar va O'zbekiston bo'ylab qulay servis uyg'unligi.
+            </p>
+          </div>
+
+          <div class="why-us-layout">
+            <div class="pillars-grid">
+              <article class="pillar-card reveal-up">
+                <span class="pillar-index tabular-nums">01</span>
+                <h3>Yuqori sifat</h3>
+                <p>100% tabiiy italyan juni, uzun tolali Pima paxtasi, zig'ir va qo'lda ishlangan buzoq charmi.</p>
+              </article>
+
+              <article class="pillar-card reveal-up">
+                <span class="pillar-index tabular-nums">02</span>
+                <h3>Zamonaviy dizayn</h3>
+                <p>Klassik tikuvchilik va zamonaviy siluet uyg'unligi — ham ofis, ham kechki tadbirlar uchun.</p>
+              </article>
+
+              <article class="pillar-card reveal-up">
+                <span class="pillar-index tabular-nums">03</span>
+                <h3>Tezkor yetkazib berish</h3>
+                <p>Toshkent shahrida 24 soat ichida, O'zbekistonning barcha viloyatlariga 2–3 ish kunida yetkaziladi.</p>
+              </article>
+
+              <article class="pillar-card reveal-up">
+                <span class="pillar-index tabular-nums">04</span>
+                <h3>Qulay xarid</h3>
+                <p>Kuryer yetkazganda kiyib ko'rish imkoniyati va 14 kun ichida oson o'lcham almashtirish.</p>
+              </article>
+
+              <article class="pillar-card reveal-up">
+                <span class="pillar-index tabular-nums">05</span>
+                <h3>Ishonchli xizmat</h3>
+                <p>Bepul tikuv moslashtirish maslahati va har bir mahsulotga rasmiy sifat kafolati.</p>
+              </article>
+            </div>
+
+            <!-- Interactive 3D Flip Craftsmanship Card -->
+            <div class="flip-showcase-wrap reveal-up">
+              <div id="craft-flip-card" class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="Atelye mato va tikuv tafsilotlarini aylantirib ko'rish">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front">
+                    <img
+                      src="/src/assets/images/fashion_shirt_trousers_1795879970085.jpg"
+                      alt="Zig'ir va paxta matoli ko'ylak tikuv detallari"
+                      loading="lazy"
+                      referrerpolicy="no-referrer"
+                    />
+                    <div class="flip-card-overlay">
+                      <span class="flip-kicker">Atelier mahorati</span>
+                      <h3>Mato va tikuv san'ati</h3>
+                      <span class="flip-hint">Tafsilot uchun bosing &#x21BB;</span>
+                    </div>
+                  </div>
+                  <div class="flip-card-back">
+                    <span class="flip-kicker">Sifat pasporti</span>
+                    <h3>Har bir chokda aniqlik</h3>
+                    <ul class="craft-specs">
+                      <li><span>Asosiy mato</span><strong>Super 130s Jun / Zig'ir</strong></li>
+                      <li><span>Tugmalar</span><strong>Tabiiy sadaf va shox</strong></li>
+                      <li><span>Astar</span><strong>Nafas oluvchi Bemberg kupro</strong></li>
+                      <li><span>Kafolat</span><strong>12 oylik tikuv kafolati</strong></li>
+                    </ul>
+                    <span class="flip-hint">Orqaga qaytarish &#x21BB;</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Customer Reviews -->
+      <section id="sharhlar" class="section reviews-section">
+        <div class="container">
+          <div class="section-header reveal-up">
+            <div>
+              <p class="section-kicker">Haqiqiy taassurotlar</p>
+              <h2 class="section-title">Mijozlar fikrlari</h2>
+            </div>
+            <p class="section-desc">
+              Toshkent, Samarqand va Buxorodagi doimiy mijozlarimizning BEK ATELIER haqidagi baholari.
+            </p>
+          </div>
+
+          <div class="reviews-grid">
+            <article class="review-card reveal-up">
+              <div class="review-stars" aria-label="5 dan 5 yulduz">★★★★★</div>
+              <p class="review-text">
+                "Milano qora kostyumini rasmiy uchrashuv uchun buyurtma qildim. Elkaga o'tirishi va matosining mayinligi kutganimdan ham yuqori chiqdi. Kuryer o'sha kuni kechqurun yetkazib berdi."
+              </p>
+              <div class="review-author">
+                <strong>Sardorbek Alimov</strong>
+                <span>Arxitektor · Toshkent</span>
+              </div>
+            </article>
+
+            <article class="review-card reveal-up">
+              <div class="review-stars" aria-label="5 dan 5 yulduz">★★★★★</div>
+              <p class="review-text">
+                "Qumrang suede bomber kurtka va zig'ir ko'ylakni oldim. O'lchamlari jadvalga aniq mos keldi, qadoqlanishi esa haqiqiy lyuks brend darajasida."
+              </p>
+              <div class="review-author">
+                <strong>Jamshidbek Karimov</strong>
+                <span>Tadbirkor · Samarqand</span>
+              </div>
+            </article>
+
+            <article class="review-card reveal-up">
+              <div class="review-stars" aria-label="5 dan 5 yulduz">★★★★★</div>
+              <p class="review-text">
+                "Espresso Chelsea etikning charmi juda yumshoq va qulay ekan. Ikki kun ichida Buxoroga yetib keldi, to'lovni Payme orqali oson amalga oshirdim."
+              </p>
+              <div class="review-author">
+                <strong>Boburmirzo Toshmatov</strong>
+                <span>Moliya direktori · Buxoro</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Newsletter -->
+      <section id="obuna" class="section newsletter-section">
+        <div class="container">
+          <div class="newsletter-box reveal-up">
+            <div class="newsletter-copy">
+              <p class="section-kicker">Yopiq klub</p>
+              <h2>Yangiliklarga obuna bo'ling</h2>
+              <p>
+                Yangi kolleksiyalar, cheklangan kapsula modellari va mavsumiy yopiq taqdimotlar haqida birinchilardan bo'lib xabar toping.
+              </p>
+            </div>
+            <form id="newsletter-form" class="newsletter-form" novalidate>
+              <div class="newsletter-input-wrap">
+                <input
+                  type="email"
+                  id="newsletter-email"
+                  placeholder="Elektron pochtangizni kiriting"
+                  aria-label="Elektron pochta manzili"
+                  required
+                />
+                <button type="submit" class="btn btn--dark" data-magnetic>Obuna bo'lish</button>
+              </div>
+              <p id="newsletter-feedback" class="form-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="aloqa" class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <a href="#bosh-sahifa" class="brand-logo brand-logo--light">BEK ATELIER</a>
+            <p class="footer-brand-desc">
+              O'zbekistonda yaratilgan zamonaviy erkaklar uslubi. Klassik did, tabiiy matolar va har bir detalda mukammallik.
+            </p>
+            <div class="social-links">
+              <button type="button" class="social-link-btn" data-info-modal="telegram">Telegram</button>
+              <button type="button" class="social-link-btn" data-info-modal="instagram">Instagram</button>
+              <button type="button" class="social-link-btn" data-info-modal="facebook">Facebook</button>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Sayt xaritasi</h3>
+            <ul>
+              <li><a href="#bosh-sahifa">Bosh sahifa</a></li>
+              <li><a href="#katalog">Katalog</a></li>
+              <li><a href="#yangi-kolleksiya">Yangi kolleksiya</a></li>
+              <li><a href="#chegirmalar">Chegirmalar</a></li>
+              <li><a href="#biz-haqimizda">Biz haqimizda</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Xizmatlar va qoidalar</h3>
+            <ul>
+              <li><button type="button" class="footer-link-btn" data-info-modal="delivery">Yetkazib berish haqida</button></li>
+              <li><button type="button" class="footer-link-btn" data-info-modal="returns">Qaytarish siyosati</button></li>
+              <li><button type="button" class="footer-link-btn" data-info-modal="sizing">O'lchamlar jadvali</button></li>
+              <li><button type="button" class="footer-link-btn" data-info-modal="payments">To'lov usullari</button></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Aloqa ma'lumotlari</h3>
+            <ul class="contact-list">
+              <li>Toshkent sh., Amir Temur shoh ko'chasi, 88</li>
+              <li><a href="tel:+998712004590" class="tabular-nums">+998 71 200 45 90</a></li>
+              <li><a href="mailto:salom@bekatelier.uz">salom@bekatelier.uz</a></li>
+              <li>Har kuni: 10:00 – 21:00</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; 2026 BEK ATELIER. Barcha huquqlar himoyalangan.</p>
+          <div class="payment-methods-list" aria-label="Qabul qilinadigan to'lov usullari">
+            <span>Click</span>
+            <span>Payme</span>
+            <span>Uzcard / Humo</span>
+            <span>Visa / Mastercard</span>
+            <span>Naqd pul</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Backdrop Overlay -->
+    <div id="overlay-backdrop" class="overlay-backdrop" hidden></div>
+
+    <!-- Shopping Cart Slide-Over Drawer -->
+    <aside id="cart-drawer" class="drawer drawer--right" aria-hidden="true" aria-labelledby="cart-drawer-title" role="dialog">
+      <div class="drawer-header">
+        <h2 id="cart-drawer-title">Xarid savati (<span id="drawer-cart-count" class="tabular-nums">0</span>)</h2>
+        <button type="button" class="drawer-close-btn" data-close-drawer="cart-drawer" aria-label="Savatni yopish">&times;</button>
+      </div>
+
+      <div id="cart-items-container" class="drawer-body">
+        <!-- Populated by js/cart.js -->
+      </div>
+
+      <div id="cart-drawer-footer" class="drawer-footer">
+        <div class="cart-summary-rows">
+          <div class="summary-row">
+            <span>Oraliq jami</span>
+            <strong id="cart-subtotal" class="tabular-nums">0 so'm</strong>
+          </div>
+          <div class="summary-row">
+            <span>Yetkazib berish</span>
+            <strong id="cart-delivery" class="tabular-nums">0 so'm</strong>
+          </div>
+          <p id="cart-free-shipping-note" class="shipping-note"></p>
+          <div class="summary-row summary-row--total">
+            <span>Jami to'lov</span>
+            <strong id="cart-total" class="tabular-nums">0 so'm</strong>
+          </div>
+        </div>
+        <button type="button" id="checkout-open-btn" class="btn btn--dark btn--full">
+          Buyurtmani rasmiylashtirish
+        </button>
+      </div>
+    </aside>
+
+    <!-- Wishlist Slide-Over Drawer -->
+    <aside id="wishlist-drawer" class="drawer drawer--right" aria-hidden="true" aria-labelledby="wishlist-drawer-title" role="dialog">
+      <div class="drawer-header">
+        <h2 id="wishlist-drawer-title">Tanlanganlar (<span id="drawer-wishlist-count" class="tabular-nums">0</span>)</h2>
+        <button type="button" class="drawer-close-btn" data-close-drawer="wishlist-drawer" aria-label="Tanlanganlarni yopish">&times;</button>
+      </div>
+      <div id="wishlist-items-container" class="drawer-body">
+        <!-- Populated by js/cart.js -->
+      </div>
+    </aside>
+
+    <!-- Product Details Modal -->
+    <div id="product-modal" class="modal" aria-hidden="true" aria-labelledby="modal-product-title" role="dialog">
+      <div class="modal-dialog modal-dialog--lg">
+        <button type="button" class="modal-close-btn" data-close-modal="product-modal" aria-label="Mahsulot oynasini yopish">&times;</button>
+        <div id="product-modal-body" class="product-modal-body">
+          <!-- Populated by js/main.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal" aria-hidden="true" aria-labelledby="checkout-modal-title" role="dialog">
+      <div class="modal-dialog modal-dialog--lg">
+        <button type="button" class="modal-close-btn" data-close-modal="checkout-modal" aria-label="Buyurtma oynasini yopish">&times;</button>
+        <div id="checkout-modal-body" class="checkout-modal-body">
+          <!-- Populated by js/checkout.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Account & Info Modal -->
+    <div id="info-modal" class="modal" aria-hidden="true" aria-labelledby="info-modal-title" role="dialog">
+      <div class="modal-dialog modal-dialog--md">
+        <button type="button" class="modal-close-btn" data-close-modal="info-modal" aria-label="Oynani yopish">&times;</button>
+        <div id="info-modal-body" class="info-modal-body">
+          <!-- Populated by js/main.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "BEK ATELIER — Premium Erkaklar Kiyimlari",
+  "description": "O'zbekiston bozori uchun premium erkaklar kiyimlari, klassik kostyumlar, poyabzal va aksessuarlar onlayn do'koni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
